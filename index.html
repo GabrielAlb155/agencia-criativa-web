@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Agência Criativa Web - design, desenvolvimento web e branding.">
+  <title>Agência Criativa Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="cabecalho">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="Agência Criativa Web - Início">
+        <span>ACW</span>
+        Agência Criativa Web
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="hero">
+      <div class="container hero-conteudo">
+        <div class="hero-texto">
+          <p class="destaque">Design que conecta marcas e pessoas</p>
+          <h1>Transformamos ideias em experiências digitais marcantes.</h1>
+          <p>
+            Criamos identidades visuais, sites responsivos e estratégias digitais
+            que ajudam negócios a crescer com criatividade e propósito.
+          </p>
+          <div class="acoes">
+            <a href="#servicos" class="botao">Conheça nossos serviços</a>
+            <a href="#contato" class="botao botao-secundario">Fale com a gente</a>
+          </div>
+        </div>
+
+        <picture class="hero-imagem">
+          <source
+            media="(max-width: 600px)"
+            srcset="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=700&q=80">
+          <source
+            media="(max-width: 1000px)"
+            srcset="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1000&q=80">
+          <img
+            src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1400&q=80"
+            srcset="
+              https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=700&q=80 700w,
+              https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1000&q=80 1000w,
+              https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1400&q=80 1400w
+            "
+            sizes="(max-width: 768px) 90vw, 45vw"
+            alt="Equipe criativa trabalhando em um projeto digital">
+        </picture>
+      </div>
+    </section>
+
+    <!-- Sobre Nós -->
+    <section id="sobre" class="secao">
+      <div class="container sobre-grid">
+        <div>
+          <p class="destaque">Sobre nós</p>
+          <h2>Criatividade com estratégia.</h2>
+        </div>
+        <div>
+          <p>
+            A Agência Criativa Web é uma equipe fictícia especializada em criar
+            soluções digitais modernas, funcionais e visualmente impactantes.
+          </p>
+          <p>
+            Valorizamos inovação, colaboração, transparência e atenção aos
+            detalhes. Nosso objetivo é transformar cada projeto em uma experiência
+            única para o cliente e para o público.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="secao secao-clara">
+      <div class="container">
+        <p class="destaque">O que fazemos</p>
+        <h2>Nossos Serviços</h2>
+
+        <div class="servicos-grid">
+          <article class="card">
+            <div class="icone">✦</div>
+            <h3>Design Gráfico</h3>
+            <p>Peças visuais criativas para redes sociais, campanhas e materiais institucionais.</p>
+          </article>
+
+          <article class="card">
+            <div class="icone">⌘</div>
+            <h3>Desenvolvimento Web</h3>
+            <p>Sites modernos, rápidos, responsivos e adaptados para diferentes dispositivos.</p>
+          </article>
+
+          <article class="card">
+            <div class="icone">◎</div>
+            <h3>Branding</h3>
+            <p>Construção de identidade visual, posicionamento e personalidade para marcas.</p>
+          </article>
+
+          <article class="card">
+            <div class="icone">↗</div>
+            <h3>Marketing Digital</h3>
+            <p>Estratégias de conteúdo e presença digital para ampliar alcance e resultados.</p>
+          </article>
+
+          <article class="card">
+            <div class="icone">▦</div>
+            <h3>UI/UX Design</h3>
+            <p>Interfaces intuitivas com foco na experiência, acessibilidade e facilidade de uso.</p>
+          </article>
+
+          <article class="card">
+            <div class="icone">⚡</div>
+            <h3>Consultoria Criativa</h3>
+            <p>Planejamento e direcionamento visual para projetos digitais e comunicação de marca.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="secao">
+      <div class="container">
+        <p class="destaque">Quem confia na gente</p>
+        <h2>Depoimentos</h2>
+
+        <div class="depoimentos">
+          <blockquote>
+            “A equipe entendeu nossa ideia desde o início e entregou um site moderno,
+            bonito e muito fácil de navegar.”
+            <cite>— Mariana Souza, Studio M</cite>
+          </blockquote>
+
+          <blockquote>
+            “Nossa identidade visual ficou muito mais profissional. O resultado
+            superou nossas expectativas.”
+            <cite>— Lucas Ferreira, LF Tech</cite>
+          </blockquote>
+
+          <blockquote>
+            “Atendimento excelente, processo organizado e muita criatividade em
+            todas as etapas.”
+            <cite>— Camila Rocha, Aurora Café</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="secao contato">
+      <div class="container contato-grid">
+        <div>
+          <p class="destaque">Vamos conversar?</p>
+          <h2>Entre em contato</h2>
+          <p>Conte sua ideia e vamos transformar seu projeto em algo memorável.</p>
+
+          <address class="dados-contato">
+            <p><strong>Endereço:</strong> Av. Criativa, 1000 - São Paulo, SP</p>
+            <p><strong>Telefone:</strong> (11) 99999-9999</p>
+            <p><strong>E-mail:</strong> contato@agenciacriativaweb.com</p>
+          </address>
+        </div>
+
+        <form class="formulario" action="#" method="post">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="6" placeholder="Como podemos ajudar?" required></textarea>
+
+          <button type="submit" class="botao">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>&copy; 2026 Agência Criativa Web. Projeto acadêmico.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,444 @@
+/* =========================
+   Configurações gerais
+========================= */
+:root {
+  --cor-fundo: #0b1020;
+  --cor-fundo-secundaria: #111936;
+  --cor-clara: #f7f8fc;
+  --cor-texto: #d8def0;
+  --cor-texto-escuro: #20263a;
+  --cor-destaque: #7c5cff;
+  --cor-destaque-2: #29d3c2;
+  --cor-borda: rgba(255, 255, 255, 0.12);
+  --raio: 1.2rem;
+  --sombra: 0 1rem 3rem rgba(0, 0, 0, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(90%, 75rem);
+  margin: 0 auto;
+}
+
+/* =========================
+   Cabeçalho e navegação
+========================= */
+.cabecalho {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(11, 16, 32, 0.92);
+  backdrop-filter: blur(0.8rem);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.nav-container {
+  min-height: 4.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.logo span {
+  display: grid;
+  place-items: center;
+  width: 2.7rem;
+  height: 2.7rem;
+  border-radius: 0.8rem;
+  background: linear-gradient(135deg, var(--cor-destaque), var(--cor-destaque-2));
+  color: white;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.menu a {
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.menu a:hover {
+  color: var(--cor-destaque-2);
+}
+
+/* =========================
+   Home / Hero
+========================= */
+.hero {
+  min-height: 88vh;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(124, 92, 255, 0.22), transparent 32%),
+    radial-gradient(circle at 85% 35%, rgba(41, 211, 194, 0.14), transparent 28%);
+}
+
+.hero-conteudo {
+  display: flex;
+  align-items: center;
+  gap: 5vw;
+  padding: 5rem 0;
+}
+
+.hero-texto,
+.hero-imagem {
+  flex: 1 1 50%;
+}
+
+.hero h1 {
+  max-width: 12ch;
+  margin: 0.7rem 0 1.3rem;
+  color: white;
+  font-size: clamp(2.5rem, 6vw, 5.8rem);
+  line-height: 0.98;
+  letter-spacing: -0.05em;
+}
+
+.hero p {
+  max-width: 42rem;
+  font-size: 1.05rem;
+}
+
+.hero-imagem img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 2rem;
+  box-shadow: var(--sombra);
+}
+
+.destaque {
+  color: var(--cor-destaque-2);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.botao {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 3.2rem;
+  padding: 0.8rem 1.4rem;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--cor-destaque), #9c4dff);
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.botao:hover {
+  transform: translateY(-2px);
+}
+
+.botao-secundario {
+  background: transparent;
+  border: 1px solid var(--cor-borda);
+}
+
+/* =========================
+   Seções
+========================= */
+.secao {
+  padding: 6rem 0;
+}
+
+.secao h2 {
+  margin: 0.5rem 0 2rem;
+  color: white;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.1;
+}
+
+.secao-clara {
+  background: var(--cor-clara);
+  color: var(--cor-texto-escuro);
+}
+
+.secao-clara h2 {
+  color: var(--cor-texto-escuro);
+}
+
+.sobre-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8vw;
+}
+
+.sobre-grid p + p {
+  margin-top: 1rem;
+}
+
+/* =========================
+   Serviços com CSS Grid
+========================= */
+.servicos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.card {
+  min-height: 15rem;
+  padding: 2rem;
+  border-radius: var(--raio);
+  background: white;
+  box-shadow: 0 0.8rem 2rem rgba(30, 38, 70, 0.08);
+}
+
+.card .icone {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 1.5rem;
+  border-radius: 0.9rem;
+  background: #ede9ff;
+  color: var(--cor-destaque);
+  font-size: 1.4rem;
+}
+
+.card h3 {
+  margin-bottom: 0.7rem;
+  font-size: 1.2rem;
+}
+
+/* =========================
+   Depoimentos
+========================= */
+.depoimentos {
+  display: flex;
+  gap: 1.5rem;
+}
+
+blockquote {
+  flex: 1;
+  padding: 2rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-fundo-secundaria);
+  font-size: 1rem;
+}
+
+cite {
+  display: block;
+  margin-top: 1.2rem;
+  color: var(--cor-destaque-2);
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* =========================
+   Contato
+========================= */
+.contato {
+  background: var(--cor-fundo-secundaria);
+}
+
+.contato-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 8vw;
+}
+
+.dados-contato {
+  margin-top: 2rem;
+  font-style: normal;
+}
+
+.dados-contato p {
+  margin-bottom: 0.7rem;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 2rem;
+  border-radius: var(--raio);
+  background: white;
+  color: var(--cor-texto-escuro);
+}
+
+.formulario input,
+.formulario textarea {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  margin-bottom: 0.7rem;
+  border: 1px solid #d8dce8;
+  border-radius: 0.8rem;
+  font: inherit;
+}
+
+.formulario textarea {
+  resize: vertical;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 2px;
+}
+
+/* =========================
+   Rodapé
+========================= */
+.rodape {
+  padding: 2rem 0;
+  text-align: center;
+  border-top: 1px solid var(--cor-borda);
+}
+
+/* =========================
+   Responsividade
+========================= */
+@media (max-width: 900px) {
+  .nav-container {
+    flex-direction: column;
+    padding: 1rem 0;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-conteudo {
+    flex-direction: column;
+  }
+
+  .hero-texto,
+  .hero-imagem {
+    width: 100%;
+  }
+
+  .hero h1 {
+    max-width: none;
+  }
+
+  .hero-imagem img {
+    aspect-ratio: 16 / 9;
+  }
+
+  .servicos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .depoimentos {
+    flex-wrap: wrap;
+  }
+
+  blockquote {
+    flex: 1 1 45%;
+  }
+
+  .contato-grid,
+  .sobre-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 92%;
+  }
+
+  .menu {
+    gap: 0.8rem 1rem;
+  }
+
+  .menu a {
+    font-size: 0.85rem;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .hero-conteudo {
+    padding: 3.5rem 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.3rem, 12vw, 4rem);
+  }
+
+  .secao {
+    padding: 4rem 0;
+  }
+
+  .servicos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .depoimentos {
+    flex-direction: column;
+  }
+
+  blockquote {
+    width: 100%;
+  }
+
+  .acoes {
+    flex-direction: column;
+  }
+
+  .botao {
+    width: 100%;
+  }
+
+  .formulario {
+    padding: 1.4rem;
+  }
+}
